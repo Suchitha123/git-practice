@@ -1,4 +1,5 @@
 In quiet code, the branches sway,
 As commits light the working way.
 From first change to the final line,
-Small steps grow strong through git's design.
+Small steps grow strong through git's design.  
+I am now practicing git on my second computer.
