@@ -3,3 +3,4 @@ As commits light the working way.
 From first change to the final line,
 Small steps grow strong through git's design.  
 I am now practicing git on my second computer.
+learning git pull today
